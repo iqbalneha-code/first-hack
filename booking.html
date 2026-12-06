@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Bookings | Sahulat</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="navbar">
+        <div class="logo">Sahulat</div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="#">Services</a>
+            <a href="my-bookings.html" class="active">My Bookings</a>
+        </nav>
+
+        <div class="profile">My Account</div>
+    </header>
+
+
+    <!-- Main Section -->
+    <main class="container">
+
+        <div class="page-heading">
+            <h1>My Bookings</h1>
+            <p>Track and manage all your service bookings.</p>
+        </div>
+
+
+        <div class="stats">
+
+            <div class="stat-card">
+                <p>Total Bookings</p>
+                <h2 id="totalBookings">0</h2>
+            </div>
+
+            <div class="stat-card">
+                <p>Active Bookings</p>
+                <h2 id="activeBookings">0</h2>
+            </div>
+
+        </div>
+
+
+        <div class="filter-section">
+
+            <h3>Filter Bookings</h3>
+
+            <div class="filter-buttons">
+
+                <button class="filter-btn active" data-status="All">All</button>
+
+                <button class="filter-btn" data-status="Pending">Pending</button>
+
+                <button class="filter-btn" data-status="Confirmed">Confirmed</button>
+
+                <button class="filter-btn" data-status="Completed">Completed</button>
+
+                <button class="filter-btn" data-status="Cancelled">Cancelled</button>
+
+            </div>
+
+        </div>
+
+
+        <div class="booking-heading">
+            <h2>Your Bookings</h2>
+            <span id="bookingCount">0 bookings found</span>
+        </div>
+
+        <div id="bookingList" class="booking-list">
+        </div>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer">
+            <h2>Sahulat</h2>
+            <p>Making everyday services simple, accessible and convenient.</p>
+            <div class="line"></div>
+            <div class="flex">
+                <div class="about">About Us</div>
+                <div class="contact">Contact</div>
+                <div class="privacy">Privacy Policy</div>
+            </div>
+            <p style="margin-top: 20px; color: #0F2A4A;">© 2026 Sahulat. All rights reserved.</p>
+        </div>
+
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
